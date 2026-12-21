@@ -16,3 +16,10 @@
 - `src/pages/Todo.jsx` — To-Do app with add/delete functionality
 - `src/pages/About.jsx` — About page for multi-page routing
 - `src/App.jsx` — React Router setup and navigation bar
+
+# Week 3 – Backend (Node.js + Express + MongoDB)
+
+- REST API for managing users with full CRUD operations
+- Mongoose connection to MongoDB
+- JWT-based register/login authentication and protected routes
+- Postman collection for testing all routes
